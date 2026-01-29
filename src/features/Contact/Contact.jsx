@@ -2,7 +2,7 @@ import { faFacebookF,faInstagram,faLinkedinIn, faXTwitter } from '@fortawesome/f
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import React from 'react'
 import './contact.css'
-import CircleButton from '../CircleButton/CircleButton'
+import CircleButton from '../../components/CircleButton/CircleButton'
 
 const Contact = () => {
     const handleClick = (url)=>{

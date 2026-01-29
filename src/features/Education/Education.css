@@ -1,6 +1,5 @@
 .education-content{
   background: linear-gradient(45deg, #141e30, #243b55) !important;
-  /* background-color:var(--primary); */
   padding-top:2%;
   padding-bottom:2%;
 } 
@@ -18,15 +17,15 @@
   position: relative;
   max-width: 1200px;
   margin: 90px auto;
-  /* color: red !important; */
+  z-index: 0;
 }
 .container-e{
   padding: 10px 50px;
   position: relative;
   width: 50%;
   opacity: 0;
+  z-index: 1;
   animation:  movedown 1s linear forwards;
-  /* background-color: rgba(0,0,0,0.3); */
 }
 @keyframes movedown {
   0%{
@@ -72,21 +71,10 @@
 .container-e .card{
   background-color: var(--primary) !important;
   color:var(--secondary)!important;
-  /* box-shadow: 0 0 5px 10px var(--dark-red) !important; */
   -webkit-box-shadow: 0 0 5px 10px var(--secondary);
   -moz-box-shadow: 0 0 5px 10px var(--secondary);
   box-shadow: 0 0 5px 10px var(--secondary);
 }
-/* .timeline-bullet {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 20px; /* Bullet width */
-  /* height: 20px; /* Bullet height */
-  /* background-color: #007bff; Bullet color */
-  /* border-radius: 50%; */
-  /* left: -10px; Adjust the distance from the timeline line */
-/* }  */
 .timeline-bullet{
   position: absolute;
   background-color: #007bff;
@@ -99,10 +87,8 @@
 }
 .container-e img{
   position: absolute;
-  /* background-color: #007bff; */
   border-radius: 50%;
   right: -20px;
-  z-index: 10;
   top:32px;
   height: 30px;
   width: 40px;
@@ -122,7 +108,7 @@
   top:0;
   left: 50%;
   margin-left: -3px;
-  z-index:1;
+  z-index:-1;
   animation: moveline 8s linear forwards;
 }
 @keyframes moveline {

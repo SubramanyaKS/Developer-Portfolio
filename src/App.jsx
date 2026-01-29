@@ -1,15 +1,14 @@
 import './App.css';
-import About from './components/About/About';
-import Education from './components/Education/Education';
+import About from './features/About/About';
+import Education from './features/Education/Education';
 import Footer from './components/Footer/Footer';
-import Header from './components/Header/Header';
+import Header from './features/Header/Header';
 import NavigationBar from './components/Navigation/NavigationBar'
 import 'bootstrap/dist/css/bootstrap.css';
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-import ProjectUI from './components/Projects/ProjectUI';
-import Experience from './components/Experience/Experience';
-import Contact from './components/Contact/Contact';
-import Skills from './components/Skills/Skills';
+import ProjectUI from './features/Projects/ProjectUI';
+import Experience from './features/Experience/Experience';
+import Contact from './features/Contact/Contact';
+import Skills from './features/Skills/Skills';
 
 function App() {
   return ( 

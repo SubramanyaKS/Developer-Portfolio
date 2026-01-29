@@ -88,3 +88,27 @@ export const skillsdata =[
   },
   
 ]
+export const educationdata = [
+  {
+    id: 1,
+    college: "College",
+    university: "University",
+    course: "degree",
+    year: "year"
+  },
+  {
+    id: 2,
+    college: "College",
+    university: "University",
+    course: "degree",
+    year: "year"
+  },
+  {
+    id: 3,
+    college: "College",
+    university: "University",
+    course: "degree",
+    year: "year"
+  }
+
+]

@@ -5,7 +5,7 @@ import image from '../../assets/image/developer_4.png';
 import { Typewriter } from 'react-simple-typewriter'
 import './Header.css';
 import { homedata } from '../../data/data';
-import CircleButton from '../CircleButton/CircleButton';
+import CircleButton from '../../components/CircleButton/CircleButton';
 
 const Header = () => {
   return (

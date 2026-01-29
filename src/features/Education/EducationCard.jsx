@@ -3,8 +3,7 @@ import Card from 'react-bootstrap/Card';
 
 const EducationCard = () => {
   return (
-    <Card  className="shadow-lg p-3 rounded mb-5">
-      
+    <Card  className="shadow-lg p-3 rounded mb-5">      
       <Card.Body>
         <Card.Title>Degree</Card.Title>
         <Card.Text className="college mb-0">
