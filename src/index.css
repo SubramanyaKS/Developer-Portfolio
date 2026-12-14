@@ -1,19 +1,22 @@
+/* =============================================================================
+   THEME VARIABLES
+   Customize your portfolio colors and background gradient in one place here.
+   ============================================================================= */
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
-  /* font-weight: 400; */
-  --primary:#1f293a;
-  --white:#fff;
-  --lighter-primary:#263652;
-  --secondary:#00eeff;
-  --icon-color:#03fc7f;
-  /* --text-color:#4ecdc4; */
-  --text-color:#57fad3;
-  
 
-  color-scheme: light dark;
+  --primary: #1f293a;
+  --lighter-primary: #263652;
+  --secondary: #00eeff;
+  --icon-color: #03fc7f;
+  --text-color: #57fad3;
+  --white: #fff;
+  --bg-gradient: linear-gradient(45deg, #141e30, #243b55);
+
+  color-scheme: dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  background-color: var(--primary);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -22,22 +25,24 @@
   -webkit-text-size-adjust: 100%;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--primary);
+}
+
 a {
   font-weight: 500;
   color: #646cff;
   text-decoration: inherit;
 }
+
 a:hover {
   color: #535bf2;
-}
-
-body {
-  margin: 0;
-  padding:0;
-  /* display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh; */
 }
 
 h1 {
@@ -52,27 +57,16 @@ button {
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: var(--primary);
   cursor: pointer;
   transition: border-color 0.25s;
 }
+
 button:hover {
-  border-color: #646cff;
+  border-color: var(--secondary);
 }
+
 button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color:var(--primary);
-  }
 }

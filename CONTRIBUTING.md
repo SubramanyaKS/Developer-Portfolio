@@ -45,10 +45,10 @@ Please read and adhere to our [Code of Conduct](CODE_OF_CONDUCT.md) to foster an
 5. **Make Changes:**
    - Make your changes, keeping in mind our coding standards.
 
-6. **Run Tests:**
-   - Ensure that your changes pass existing tests and write new tests if necessary.
+6. **Verify Build:**
+   - Ensure that your changes build cleanly without errors:
      ```bash
-     npm test
+     npm run build
      ```
 
 7. **Commit Changes:**
@@ -74,6 +74,6 @@ Please read and adhere to our [Code of Conduct](CODE_OF_CONDUCT.md) to foster an
 
 ## Thank You
 
-Thank you for contributing to  NewsApp! Your efforts help make our project better.
+Thank you for contributing to Developer Portfolio! Your efforts help make our project better.
 
 Happy Coding!

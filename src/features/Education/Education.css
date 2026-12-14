@@ -1,5 +1,5 @@
 .education-content{
-  background: linear-gradient(45deg, #141e30, #243b55) !important;
+  background: var(--bg-gradient) !important;
   padding-top:2%;
   padding-bottom:2%;
 } 

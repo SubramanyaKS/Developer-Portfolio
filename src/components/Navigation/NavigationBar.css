@@ -46,6 +46,6 @@
     padding-right: 2%;
     border-radius: 16px;
   } */
-  .fa-code, .fa-globe, .fa-briefcase, .fa-book-open, .fa-house, .fa-user{
+  .fa-code, .fa-globe, .fa-briefcase, .fa-book-open, .fa-house, .fa-user, .fa-laptop-code{
     color:var(--icon-color)
   }

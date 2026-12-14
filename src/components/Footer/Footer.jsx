@@ -1,13 +1,13 @@
-import React from 'react'
+import React from 'react';
 import './Footer.css';
+import { siteConfig } from '../../data/data';
 
 const Footer = () => {
   return (
-    <div className="footer">
-        {/* change name */}
-        <p className="footer-text p-2">Designed and built by Subramanya</p>
-    </div>
-  )
-}
+    <footer className="footer">
+      <p className="footer-text p-2 mb-0">{siteConfig.footerText}</p>
+    </footer>
+  );
+};
 
-export default Footer
+export default Footer;

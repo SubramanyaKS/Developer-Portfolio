@@ -1,4 +1,4 @@
-import React from 'react'
+import React from 'react';
 import './About.css';
 import { Container, Row, Col } from "react-bootstrap";
 import { aboutdata } from '../../data/data';
@@ -6,27 +6,42 @@ import { Zoom } from "react-awesome-reveal";
 
 const About = () => {
   return (
-    <div className="about" id="about">
-        <h2 className="heading">Who I am?</h2>
-        <Zoom>
-        <Row>
-          <Col xs={8} md={8}>
-          <p className="info">{aboutdata.intro}</p>
-          <p className='info'>{aboutdata.description}</p>
-         <div>
-           <h6><b>Tech Stack</b></h6>
-           <img src="https://img.icons8.com/color/48/000000/css3.png" alt="html"/>
-            <img src="https://img.icons8.com/ultraviolet/48/000000/react--v1.png" />
-            <img src="https://img.icons8.com/color/48/000000/javascript--v1.png" />
-         </div>
-          </Col>
-          <Col>
-          <img src={aboutdata.image} height="300" width="300" alt="your image"/>
-          </Col>
-        </Row>
+    <section className="about" id="about">
+      <Container>
+        <h2 className="heading">{aboutdata.heading || "Who I am?"}</h2>
+        <Zoom triggerOnce>
+          <Row className="align-items-center">
+            <Col xs={12} md={8}>
+              <p className="info">{aboutdata.intro}</p>
+              <p className="info">{aboutdata.description}</p>
+              {aboutdata.techStack && aboutdata.techStack.length > 0 && (
+                <div>
+                  <h6><b>Tech Stack</b></h6>
+                  {aboutdata.techStack.map((tech) => (
+                    <img
+                      key={tech.name}
+                      src={tech.image}
+                      alt={tech.name}
+                      title={tech.name}
+                      className="me-2"
+                    />
+                  ))}
+                </div>
+              )}
+            </Col>
+            <Col xs={12} md={4} className="text-center mt-4 mt-md-0">
+              <img
+                src={aboutdata.image}
+                className="img-fluid rounded"
+                style={{ maxHeight: "300px", objectFit: "cover" }}
+                alt="Profile"
+              />
+            </Col>
+          </Row>
         </Zoom>
-    </div>
-  )
-}
+      </Container>
+    </section>
+  );
+};
 
-export default About
+export default About;

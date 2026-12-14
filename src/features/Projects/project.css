@@ -48,23 +48,28 @@
   }
   .neo-button{
     margin: 2%;
-    height: 40px;
-    outline: 0 !important;
+    width: 44px;
+    height: 44px;
+    outline: 0;
     cursor: pointer;
     color: #fff;
     font-size: 15px;
     border: none;
-    margin-right: 20px;
+    margin-right: 12px;
     border-radius: 50%;
+    text-decoration: none;
     background: linear-gradient(150deg, var(--primary), var(--secondary));
     box-shadow: 0px 0px 5px var(--secondary), 0px 0px 5px var(--secondary);
+  }
+  .neo-button:hover {
+    color: #fff;
   }
 
   .tech{
     color:var(--icon-color)
   }
   .project{
-    background: linear-gradient(45deg, #141e30, #243b55) !important;
+    background: var(--bg-gradient) !important;
     padding: 2%;
 
   }

@@ -1,6 +1,6 @@
 .contact{
     text-align: center;
-    background: linear-gradient(45deg, #141e30, #243b55) !important;
+    background: var(--bg-gradient) !important;
     color: #fff;
     padding: 5%;
 }
