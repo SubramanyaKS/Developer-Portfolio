@@ -7,8 +7,8 @@ import { getSocialIcon, openExternalLink } from '../../utils/socialIcons';
 const Contact = () => {
   return (
     <section className="contact" id="contact">
-      <h2 className="text-center heading mb-0" style={{ fontFamily: "cursive" }}>
-        &nbsp; {contactdata.heading}
+      <h2 className="text-center heading mb-2">
+        {contactdata.heading}
       </h2>
       <h5 className="mb-2">{contactdata.subtitle}</h5>
       <div className="icon-button-container">

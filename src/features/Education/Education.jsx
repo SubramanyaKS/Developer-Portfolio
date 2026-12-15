@@ -1,4 +1,5 @@
 import { Container } from 'react-bootstrap';
+import { Fade } from 'react-awesome-reveal';
 import EducationCard from './EducationCard';
 import { educationdata } from '../../data/data';
 import './Education.css';
@@ -8,9 +9,7 @@ const Education = () => {
 
   return (
     <section className="education-content" id="education">
-      <h2 className="text-center heading mb-5" style={{ fontFamily: "cursive" }}>
-        &nbsp; Education.
-      </h2>
+      <h2 className="text-center heading mb-5">Education</h2>
       <Container>
         <div className="timeline">
           {educationdata.map((data, i) => (
@@ -21,7 +20,9 @@ const Education = () => {
               }`}
             >
               <div className="timeline-bullet"></div>
-              <EducationCard data={data} />
+              <Fade direction="up" triggerOnce>
+                <EducationCard data={data} />
+              </Fade>
               <span
                 className={
                   i % 2 === 0 ? "left-container-arrow" : "right-container-arrow"

@@ -3,7 +3,7 @@
     /* background-color:var(--primary) !important; */
     
     background: var(--bg-gradient) !important;
-    color:#fff;
+    color: var(--text-primary);
     padding:1%;
     margin:0;
   }

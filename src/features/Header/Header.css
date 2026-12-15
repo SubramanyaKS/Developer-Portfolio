@@ -24,14 +24,21 @@
 }
   .icons-button-container{
     display: flex;
-    align-items:baseline;
-    justify-content:baseline;
-    margin-bottom: 3%;
-    margin-top: 10%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
   }
   .outline-button{
     background-color:var(--primary);
     border: 1px solid var(--secondary);
     color:var(--secondary);
     border-radius: 45px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+  }
+  .outline-button:hover{
+    background-color: var(--secondary);
+    color: var(--primary);
+    transform: translateY(-2px);
   }

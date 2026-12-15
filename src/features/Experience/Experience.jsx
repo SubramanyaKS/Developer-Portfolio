@@ -10,12 +10,10 @@ const Experience = () => {
 
   return (
     <section id="experience" className="experience-content">
-      <h2 className="text-center heading mb-5" style={{ fontFamily: "cursive" }}>
-        &nbsp; Experience.
-      </h2>
+      <h2 className="text-center heading mb-5">Experience</h2>
       <Slide direction="up" triggerOnce>
         <Container>
-          <Row>
+          <Row className="g-4 justify-content-center">
             {experiencedata.map((data) => (
               <Col key={data.id} xs={12} md={6} className="d-flex justify-content-center">
                 <ExperienceCard data={data} />

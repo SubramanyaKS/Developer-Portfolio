@@ -1,21 +1,37 @@
-.card{
-    background-color: var(--lighter-primary);
-    color:var(--secondary);
+.experience-content {
+  padding: 4rem 0;
+  background: var(--bg-gradient) !important;
 }
-.experience-content{
-    padding-top: 1%;
-    background: var(--bg-gradient) !important;
+
+.experience-card {
+  max-width: 26rem;
+  background-color: var(--card-bg) !important;
+  color: var(--text-primary);
+  border: 1px solid var(--card-border) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
-.card-title{
-    margin-bottom:5%;
+
+.experience-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 238, 255, 0.2) !important;
 }
-.cardtext{
-    display: none;
-    margin-top: 10%;
+
+.experience-card-img {
+  height: 180px;
+  object-fit: cover;
 }
-.card:hover .cardtext{
-    display: block;
+
+.experience-card-title {
+  color: var(--secondary) !important;
+  margin-bottom: 0.4rem;
 }
-.card-subtitle{
-    color:#fff;
+
+.experience-card-subtitle {
+  color: var(--icon-color) !important;
+  font-size: 0.95rem;
+}
+
+.experience-card-text {
+  color: var(--text-muted);
+  line-height: 1.6;
 }

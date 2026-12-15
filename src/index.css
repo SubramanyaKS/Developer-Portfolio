@@ -1,21 +1,33 @@
 /* =============================================================================
    THEME VARIABLES
-   Customize your portfolio colors and background gradient in one place here.
+   Customize your dark and light theme colors, fonts, and gradients here.
    ============================================================================= */
 :root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
+  --font-body: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-heading: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
 
+  /* Dark theme (default) */
   --primary: #1f293a;
   --lighter-primary: #263652;
   --secondary: #00eeff;
   --icon-color: #03fc7f;
   --text-color: #57fad3;
   --white: #fff;
+  --text-primary: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.85);
+  --card-bg: #263652;
+  --card-border: rgba(0, 238, 255, 0.2);
+  --navbar-bg: #263652;
+  --timeline-line: rgba(255, 255, 255, 0.4);
+  --badge-bg: rgba(3, 252, 127, 0.12);
+  --badge-border: rgba(3, 252, 127, 0.35);
   --bg-gradient: linear-gradient(45deg, #141e30, #243b55);
 
+  font-family: var(--font-body);
+  line-height: 1.5;
+
   color-scheme: dark;
-  color: rgba(255, 255, 255, 0.87);
+  color: var(--text-primary);
   background-color: var(--primary);
 
   font-synthesis: none;
@@ -25,6 +37,25 @@
   -webkit-text-size-adjust: 100%;
 }
 
+[data-theme="light"] {
+  --primary: #f8fafc;
+  --lighter-primary: #ffffff;
+  --secondary: #0284c7;
+  --icon-color: #059669;
+  --text-color: #0369a1;
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --card-bg: #ffffff;
+  --card-border: rgba(15, 23, 42, 0.12);
+  --navbar-bg: #ffffff;
+  --timeline-line: rgba(15, 23, 42, 0.2);
+  --badge-bg: rgba(5, 150, 105, 0.1);
+  --badge-border: rgba(5, 150, 105, 0.35);
+  --bg-gradient: linear-gradient(45deg, #f8fafc, #e2e8f0);
+
+  color-scheme: light;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -32,22 +63,45 @@ html {
 body {
   margin: 0;
   padding: 0;
+  font-family: var(--font-body);
+  color: var(--text-primary);
   background-color: var(--primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+section {
+  scroll-margin-top: 76px;
+}
+
+h1,
+h2,
+h3,
+h4,
+.heading {
+  font-family: var(--font-heading);
+}
+
+.heading {
+  color: var(--secondary);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 2.5rem;
 }
 
 a {
   font-weight: 500;
-  color: #646cff;
+  color: var(--secondary);
   text-decoration: inherit;
 }
 
 a:hover {
-  color: #535bf2;
+  color: var(--text-color);
 }
 
 h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
 }
 
 button {
@@ -58,15 +112,16 @@ button {
   font-weight: 500;
   font-family: inherit;
   background-color: var(--primary);
+  color: var(--text-primary);
   cursor: pointer;
-  transition: border-color 0.25s;
+  transition: border-color 0.25s, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 button:hover {
   border-color: var(--secondary);
 }
 
-button:focus,
 button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+  outline: 2px solid var(--secondary);
+  outline-offset: 3px;
 }

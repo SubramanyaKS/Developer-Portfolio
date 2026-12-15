@@ -18,7 +18,7 @@ const Header = () => {
   };
 
   return (
-    <section className="home" id="home" style={{ backgroundColor: "var(--primary)", color: "#fff" }}>
+    <section className="home" id="home" style={{ backgroundColor: "var(--primary)", color: "var(--text-primary)" }}>
       <Container>
         <Row className="align-items-center">
           <Col md={6} sm={12} className="home-content">

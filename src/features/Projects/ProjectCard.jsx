@@ -1,33 +1,62 @@
-import React from "react";
+import React, { useState } from "react";
 import "./project.css";
-import fallbackImage from "../../assets/image/project.jpg";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faExternalLink, faDownload } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 
 const ProjectCard = ({ data }) => {
-  const projectImage = data.image || fallbackImage;
+  const [isFlipped, setIsFlipped] = useState(false);
+  const projectImage = data.image || "./image/project.jpg";
+
+  const handleToggleFlip = () => {
+    setIsFlipped((prev) => !prev);
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      handleToggleFlip();
+    }
+  };
 
   return (
-    <div className="shadow-lg flip-card">
+    <div
+      className={`shadow-lg flip-card ${isFlipped ? "is-flipped" : ""}`}
+      onClick={handleToggleFlip}
+      onKeyDown={handleKeyDown}
+      role="button"
+      tabIndex={0}
+      aria-pressed={isFlipped}
+      aria-label={`${data.title} — click or press Enter to view details`}
+    >
       <div className="flip-card-inner">
         <div className="flip-card-front">
           <img
             src={projectImage}
-            className="card-img-top"
+            className="project-card-img"
             alt={data.title || "Project thumbnail"}
           />
-          <h4 className="card-title text-center mt-2">{data.title}</h4>
-          <h6 className="card-subtitle text-center">{data.subtitle}</h6>
-          {Array.isArray(data.tech) && data.tech.length > 0 && (
-            <p className="tech text-center m-3">
-              {data.tech.map((item) => item.trim()).join(" • ")}
-            </p>
-          )}
+          <div className="project-card-body">
+            <h4 className="project-card-title text-center">{data.title}</h4>
+            <h6 className="project-card-subtitle text-center">{data.subtitle}</h6>
+            {Array.isArray(data.tech) && data.tech.length > 0 && (
+              <div className="tech-badges">
+                {data.tech.map((item, idx) => (
+                  <span key={idx} className="tech-badge">
+                    {item.trim()}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
         <div className="flip-card-back">
-          <p className="card-text">{data.description}</p>
-          <div className="social-buttons mt-4">
+          <h5 className="project-card-title mb-3">{data.title}</h5>
+          <p className="project-card-description">{data.description}</p>
+          <div
+            className="social-buttons"
+            onClick={(e) => e.stopPropagation()}
+          >
             {data.githubLink && (
               <a
                 href={data.githubLink}

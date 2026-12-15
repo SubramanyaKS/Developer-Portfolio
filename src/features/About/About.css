@@ -1,7 +1,7 @@
 .about{  
     background: var(--bg-gradient) !important;
     padding:5%;
-    color:var(--white);
+    color:var(--text-primary);
 }
 .heading{
     color:var(--secondary);

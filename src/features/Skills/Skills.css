@@ -1,7 +1,30 @@
-.skills{
-    background: var(--bg-gradient) !important;
+.skills {
+  background: var(--bg-gradient) !important;
+  padding: 4rem 0;
 }
-.skill-container{
-    background-color:var(--lighter-primary) ;
 
+.skill-container {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 1.5rem 1.25rem;
+  width: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-container:hover {
+  transform: translateY(-5px);
+  border-color: var(--secondary);
+  box-shadow: 0 8px 20px rgba(0, 238, 255, 0.25) !important;
+}
+
+.skill-name {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
 }

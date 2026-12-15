@@ -1,7 +1,7 @@
 .contact{
     text-align: center;
     background: var(--bg-gradient) !important;
-    color: #fff;
+    color: var(--text-primary);
     padding: 5%;
 }
 
@@ -13,7 +13,9 @@
 }
 .icon-button-container{
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    padding-top: 3%;
+    gap: 14px;
+    padding-top: 1.5rem;
 }

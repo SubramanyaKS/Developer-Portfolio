@@ -11,16 +11,14 @@
   "dependencies": {
     "@emotion/react": "^11.11.1",
     "@fortawesome/fontawesome-svg-core": "^7.1.0",
-    "@fortawesome/free-brands-svg-icons": "^6.1.0",
+    "@fortawesome/free-brands-svg-icons": "^7.1.0",
     "@fortawesome/free-solid-svg-icons": "^7.1.0",
     "@fortawesome/react-fontawesome": "^3.1.1",
     "bootstrap": "^5.2.3",
-    "font-awesome": "^4.7.0",
     "react": "19.2.4",
     "react-awesome-reveal": "^4.2.6",
     "react-bootstrap": "^2.7.4",
     "react-dom": "19.2.4",
-    "react-router-dom": "^6.11.0",
     "react-simple-typewriter": "^5.0.1"
   },
   "devDependencies": {

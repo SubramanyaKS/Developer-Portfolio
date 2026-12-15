@@ -10,6 +10,8 @@ import {
   faCode,
   faGlobe,
   faLaptopCode,
+  faSun,
+  faMoon,
 } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -19,8 +21,11 @@ import {
   skillsdata,
   projectsdata,
 } from "../../data/data";
+import { useTheme } from "../../hooks/useTheme";
 
 const NavigationBar = () => {
+  const { theme, toggleTheme } = useTheme();
+
   const navItems = [
     { label: "Home", href: "#home", icon: faHome, show: true },
     { label: "About", href: "#about", icon: faUser, show: true },
@@ -55,7 +60,7 @@ const NavigationBar = () => {
     <Navbar
       collapseOnSelect
       expand="lg"
-      variant="dark"
+      variant={theme === "dark" ? "dark" : "light"}
       sticky="top"
       className="shadow-lg p-3 mb-0"
     >
@@ -69,9 +74,20 @@ const NavigationBar = () => {
         >
           {siteConfig.brandName}
         </Navbar.Brand>
-        <Navbar.Toggle aria-controls="responsive-navbar-nav" />
+        <div className="d-flex align-items-center gap-2 order-lg-last">
+          <button
+            type="button"
+            className="theme-toggle-btn"
+            onClick={toggleTheme}
+            aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+            title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+          >
+            <FontAwesomeIcon icon={theme === "dark" ? faSun : faMoon} />
+          </button>
+          <Navbar.Toggle aria-controls="responsive-navbar-nav" />
+        </div>
         <Navbar.Collapse id="responsive-navbar-nav" className="justify-content-end">
-          <Nav className="ms-auto">
+          <Nav className="ms-auto me-lg-3">
             {navItems.map((item) => (
               <Nav.Link key={item.href} className="navig m-2" href={item.href}>
                 <span className="navigation-link d-flex align-items-center gap-2">

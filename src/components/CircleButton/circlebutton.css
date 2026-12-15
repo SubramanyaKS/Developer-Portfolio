@@ -1,32 +1,28 @@
 .circle-button {
-    width: 55px;
-    height: 55px;
-    background-color: var(--lighter-primary); /* Facebook blue color */
-    border-radius: 50%;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    outline: none;
-    transition: background-color 0.3s;
-    margin: 1%;
-  }
-  
-  .circle-button:hover {
-    box-shadow: 0px 0px 5px 5px var(--secondary);
-    width: 58px;
-    height: 58px;
+  width: 54px;
+  height: 54px;
+  background-color: var(--card-bg);
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
 
-  }
-  .circle-button .icon{
-    color:var(--secondary);
-    border-radius: 50%;
+.circle-button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px var(--secondary);
+}
 
-  }
-  
-  .circle-button:focus {
-    outline: none;
-  }
-  
+.circle-button .icon {
+  color: var(--secondary);
+  font-size: 1.35rem;
+}
+
+.circle-button:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 3px;
+}

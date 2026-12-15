@@ -8,16 +8,14 @@ function Skills() {
   if (!skillsdata || skillsdata.length === 0) return null;
 
   return (
-    <section id="skills" className="skills p-3">
-      <h2 className="text-center heading" style={{ fontFamily: "cursive" }}>
-        Skills.
-      </h2>
-      <Container fluid>
-        <Row className="row-cols-2 row-cols-md-5 row-eq-height">
+    <section id="skills" className="skills">
+      <h2 className="text-center heading mb-5">Skills</h2>
+      <Container>
+        <Row className="g-4 row-cols-2 row-cols-sm-3 row-cols-md-5 justify-content-center">
           {skillsdata.map((data, i) => (
             <Col
               key={data.id ?? i}
-              className="mb-4 d-flex align-items-center justify-content-center"
+              className="d-flex align-items-center justify-content-center"
             >
               <SkillsContainer data={data} />
             </Col>

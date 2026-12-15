@@ -8,6 +8,8 @@
 export const siteConfig = {
   brandName: "Your Logo",
   footerText: "Designed and built by Your Name",
+  // Default color theme: "dark" or "light"
+  defaultTheme: "dark",
 };
 
 export const socialLinks = [

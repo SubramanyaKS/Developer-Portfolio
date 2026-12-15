@@ -29,7 +29,8 @@
   }
   
   .navbar{
-    background-color: var(--lighter-primary);
+    background-color: var(--navbar-bg);
+    transition: background-color 0.25s ease;
   }
   .nav-link::before {
     transition: 300ms;
@@ -48,4 +49,24 @@
   } */
   .fa-code, .fa-globe, .fa-briefcase, .fa-book-open, .fa-house, .fa-user, .fa-laptop-code{
     color:var(--icon-color)
+  }
+
+  .theme-toggle-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--card-border);
+    background-color: var(--primary);
+    color: var(--secondary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.25s ease;
+  }
+
+  .theme-toggle-btn:hover {
+    transform: scale(1.08);
+    border-color: var(--secondary);
   }
