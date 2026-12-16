@@ -1,6 +1,14 @@
 # Developer Portfolio
 
-A customizable developer portfolio template built with React, Vite, and Bootstrap.
+A clean, customizable developer portfolio template built with React, Vite, and Bootstrap — designed so anyone can fork it and personalize it in minutes.
+
+### Features
+
+* **Single-File Customization:** Update all text, links, images, and sections from `src/data/data.js`.
+* **Light & Dark Mode:** Built-in navbar theme toggle with `localStorage` persistence and configurable default theme.
+* **Auto-Hiding Sections:** Leave any section array empty (`[]`) to automatically hide that section and its navbar link.
+* **Responsive & Touch-Friendly:** Mobile-friendly navigation, responsive cards, scroll-triggered timeline animations, and tap/keyboard-accessible project flip cards.
+* **Easy Theming:** Customize both dark and light color palettes, gradients, and fonts via CSS variables in `src/index.css`.
 
 ### Technologies Used
 
@@ -46,24 +54,30 @@ http://localhost:5173
 npm run build
 ```
 
+6. Preview the production build locally:
+
+```bash
+npm run preview
+```
+
 ### How to Customize
 
 Most of the portfolio can be customized without touching any React components:
 
 1. **Edit your content in `src/data/data.js`:**
-   * `siteConfig`: Navbar brand/logo text and footer text.
+   * `siteConfig`: Navbar brand/logo text, footer text, and `defaultTheme` (`"dark"` or `"light"`).
    * `socialLinks`: Your social profiles (`github`, `linkedin`, `x`, `instagram`, `facebook`, `website`). Used in both the Hero and Contact sections.
    * `contactdata`: Contact heading, subtitle, and email address.
    * `homedata`: Name, intro line, typewriter roles, `resumeLink` (set to `""` to hide), and optional custom hero `image`.
-   * `aboutdata`: Bio text, profile photo, and `techStack` icons.
+   * `aboutdata`: Section heading, bio text, profile photo, and `techStack` icons.
    * `experiencedata`, `educationdata`, `skillsdata`, `projectsdata`: Add, edit, or remove entries. **Leave any array empty (`[]`) to automatically hide that section and its navbar link.**
 2. **Replace images & resume:**
    * Place your photos inside `public/image/` and reference them as `./image/your-photo.jpg` in `src/data/data.js`.
    * Place your resume PDF in `public/resume.pdf` (or set `homedata.resumeLink` to an external URL).
-3. **Customize colors & theme:**
-   * Edit the CSS variables in `src/index.css` (`--primary`, `--lighter-primary`, `--secondary`, `--icon-color`, `--bg-gradient`).
-4. **Update page title & favicon:**
-   * Update `<title>`, `<meta name="description">`, and the favicon in `index.html`.
+3. **Customize colors, fonts & themes:**
+   * Edit the dark (`:root`) and light (`[data-theme="light"]`) CSS variables in `src/index.css` (`--primary`, `--secondary`, `--icon-color`, `--card-bg`, `--bg-gradient`, `--font-body`, `--font-heading`).
+4. **Update page title, favicon & social preview (SEO):**
+   * Update `<title>`, `<meta name="description">`, and the Open Graph / Twitter Card tags in `index.html`, and replace `public/favicon.svg` with your own icon if desired.
 
 ## Contribution
 

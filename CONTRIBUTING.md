@@ -45,9 +45,10 @@ Please read and adhere to our [Code of Conduct](CODE_OF_CONDUCT.md) to foster an
 5. **Make Changes:**
    - Make your changes, keeping in mind our coding standards.
 
-6. **Verify Build:**
-   - Ensure that your changes build cleanly without errors:
+6. **Lint & Verify Build:**
+   - Ensure that your changes pass linting and build cleanly without errors:
      ```bash
+     npm run lint
      npm run build
      ```
 
