@@ -34,6 +34,18 @@
       content="A customizable developer portfolio showcasing projects, skills, experience, and education."
     />
     <meta name="twitter:image" content="https://your-portfolio-url.com/image/project.jpg" />
+
+    <!-- Prevent theme flash (FOUC) when user has a saved light/dark preference -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -79,6 +79,17 @@ Most of the portfolio can be customized without touching any React components:
 4. **Update page title, favicon & social preview (SEO):**
    * Update `<title>`, `<meta name="description">`, and the Open Graph / Twitter Card tags in `index.html`, and replace `public/favicon.svg` with your own icon if desired.
 
+### Deployment
+
+This template is configured with `base: './'` in `vite.config.js` so it works out of the box on root domains and subpaths:
+
+* **GitHub Pages (Automatic):**
+  1. Fork this repository and customize `src/data/data.js`.
+  2. In your GitHub repo, go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
+  3. Push to `main` — the included `.github/workflows/deploy.yml` workflow will automatically build and publish your site.
+* **Vercel:** Import your forked repository at [vercel.com/new](https://vercel.com/new) (Vite is auto-detected; build command `npm run build`, output directory `dist`).
+* **Netlify:** Import your forked repository at [app.netlify.com](https://app.netlify.com/) (build command `npm run build`, publish directory `dist`).
+
 ## Contribution
 
 We welcome contributions! If you'd like to contribute to Developer Portfolio, please follow our [Contribution Guidelines](https://github.com/SubramanyaKS/Developer-Portfolio/blob/main/CONTRIBUTING.md).

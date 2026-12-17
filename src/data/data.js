@@ -55,8 +55,8 @@ export const homedata = {
     "MERN Stack Developer",
     "React Native Developer",
   ],
-  // Set to a URL or place a PDF in `public/` (e.g. "./resume.pdf"). Set to "" or null to hide the button.
-  resumeLink: "./resume.pdf",
+  // Set to a URL or place a PDF in `public/resume.pdf` and set "./resume.pdf". Leave "" to hide the button.
+  resumeLink: "",
   // Optional: override the default hero illustration (e.g. "./image/hero.png"). Leave empty to use default.
   image: "",
 };
@@ -89,6 +89,7 @@ export const experiencedata = [
     id: 1,
     title: "Web Developer",
     subtitle: "ABC Innovations Pvt. Ltd.",
+    duration: "2023 - Present",
     description: "Worked as a web developer and built responsive web applications.",
     image: "./image/project.jpg",
     githubLink: "https://github.com/",
@@ -98,6 +99,7 @@ export const experiencedata = [
     id: 2,
     title: "Software Engineer",
     subtitle: "XYZ Company",
+    duration: "2022 - 2023",
     description:
       "My first internship helped me gain hands-on experience in web development. Worked on project 'ABC'.",
     image: "./image/project.jpg",

@@ -26,7 +26,7 @@ const Header = () => {
             <h1 className="mb-3 name">{homedata.name}</h1>
             <h3 className="mb-4">
               I Am{' '}
-              <span className="text-primary">
+              <span className="typewriter-text">
                 <Typewriter
                   words={homedata.tech}
                   loop={0}
