@@ -9,7 +9,8 @@
     width: 0%;
     bottom: 5px;
   }
-  .navig:hover::before {
+  .navig:hover::before,
+  .navig.active::before {
     width: 90%;
   }
   .nav-link {
@@ -24,7 +25,8 @@
     opacity: 0.75;
   }
   
-  .nav-link:hover {
+  .nav-link:hover,
+  .nav-link.active {
     opacity: 1;
   }
   

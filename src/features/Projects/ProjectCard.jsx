@@ -35,6 +35,8 @@ const ProjectCard = ({ data }) => {
             src={projectImage}
             className="project-card-img"
             alt={data.title || "Project thumbnail"}
+            loading="lazy"
+            decoding="async"
           />
           <div className="project-card-body">
             <h4 className="project-card-title text-center">{data.title}</h4>

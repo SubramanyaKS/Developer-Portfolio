@@ -5,3 +5,22 @@ body {
   padding: 0;
   overflow-x: hidden;
 }
+
+.skip-to-content {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 2000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: var(--secondary);
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+  color: var(--primary);
+}

@@ -7,6 +7,7 @@
 
 export const siteConfig = {
   brandName: "Your Logo",
+  pageTitle: "Developer Portfolio",
   footerText: "Designed and built by Your Name",
   // Default color theme: "dark" or "light"
   defaultTheme: "dark",

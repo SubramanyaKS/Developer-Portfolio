@@ -24,6 +24,8 @@ const About = () => {
                       alt={tech.name}
                       title={tech.name}
                       className="me-2"
+                      loading="lazy"
+                      decoding="async"
                     />
                   ))}
                 </div>
@@ -35,6 +37,8 @@ const About = () => {
                 className="img-fluid rounded"
                 style={{ maxHeight: "300px", objectFit: "cover" }}
                 alt="Profile"
+                loading="lazy"
+                decoding="async"
               />
             </Col>
           </Row>
