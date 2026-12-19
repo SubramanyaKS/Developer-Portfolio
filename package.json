@@ -1,7 +1,9 @@
 {
   "name": "developer-portfolio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "A clean, customizable developer portfolio template built with React, Vite, and Bootstrap.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -1,99 +1,164 @@
+<div align="center">
+
 # Developer Portfolio
 
-A clean, customizable developer portfolio template built with React, Vite, and Bootstrap — designed so anyone can fork it and personalize it in minutes.
+**A modern, responsive, and easy-to-customize developer portfolio template built with React, Vite, and Bootstrap.**
 
-### Features
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](https://react-bootstrap.github.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-03fc7f?style=for-the-badge)](./LICENSE)
 
-* **Single-File Customization:** Update all text, links, images, and sections from `src/data/data.js`.
-* **Light & Dark Mode:** Built-in navbar theme toggle with `localStorage` persistence and configurable default theme.
-* **Auto-Hiding Sections:** Leave any section array empty (`[]`) to automatically hide that section and its navbar link.
-* **Responsive & Touch-Friendly:** Mobile-friendly navigation, responsive cards, scroll-triggered timeline animations, and tap/keyboard-accessible project flip cards.
-* **Easy Theming:** Customize both dark and light color palettes, gradients, and fonts via CSS variables in `src/index.css`.
+[Live Demo](https://subramanyaks.github.io/Developer-Portfolio/) · [Report Bug](https://github.com/SubramanyaKS/Developer-Portfolio/issues/new?template=bug_report.md) · [Request Feature](https://github.com/SubramanyaKS/Developer-Portfolio/issues/new?template=feature_request.md)
 
-### Technologies Used
+</div>
 
-* [<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>](https://react.dev/)
-* [<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>](https://vitejs.dev/)
-* [<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>](https://react-bootstrap.github.io/)
+---
+
+## Overview
+
+**Developer Portfolio** is designed so anyone can fork the repository, update a single configuration file, and deploy a personal portfolio in minutes—without needing to modify React components.
+
+### Key Features
+
+- **Single-File Content Config:** Update your name, bio, social links, resume, experience, education, skills, and projects from `src/data/data.js`.
+- **Light & Dark Mode:** Built-in navbar theme toggle with `localStorage` persistence, configurable default theme, and zero flash-of-wrong-theme on reload.
+- **Auto-Hiding Sections:** Leave any section array (`experiencedata`, `educationdata`, `skillsdata`, `projectsdata`) empty (`[]`) to automatically hide both the section and its navbar link.
+- **Responsive & Accessible UX:** Scroll-spy active navbar highlights, floating Back-to-Top button, keyboard "Skip to content" link, tap/keyboard-accessible project flip cards, and lazy-loaded images.
+- **One-Place Theming:** Customize dark/light color palettes, background gradients, and typography via CSS variables in `src/index.css`.
+- **SEO & CI/CD Ready:** Preconfigured Open Graph / Twitter Card metadata, ESLint workflow (`.github/workflows/ci.yml`), and automatic GitHub Pages deployment (`.github/workflows/deploy.yml`).
+
+---
+
+## Preview
+
+> Add screenshots of your deployed portfolio here (e.g., Dark Mode and Light Mode) once published.
+
+<!--
+| Dark Mode | Light Mode |
+| :---: | :---: |
+| ![Dark Mode](./public/image/preview-dark.png) | ![Light Mode](./public/image/preview-light.png) |
+-->
+
+---
+
+## Getting Started
 
 ### Prerequisites
 
-* [![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/) (v18+ recommended)
-* [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- [Git](https://git-scm.com/)
 
-### Run and Setup
+### Installation & Local Development
 
-1. Fork and clone the repository:
+1. **Fork and clone the repository:**
+   ```bash
+   git clone https://github.com/SubramanyaKS/Developer-Portfolio.git
+   cd Developer-Portfolio
+   ```
 
-```bash
-git clone https://github.com/SubramanyaKS/Developer-Portfolio.git
-cd Developer-Portfolio
-```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-2. Install dependencies:
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-```bash
-npm install
-```
+### Available Scripts
 
-3. Start the development server:
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Starts the local Vite development server with hot reload |
+| `npm run build` | Creates an optimized production build in `dist/` |
+| `npm run preview` | Serves the production build locally for verification |
+| `npm run lint` | Runs ESLint across the codebase |
 
-```bash
-npm run dev
-```
+---
 
-4. Open the local URL shown in your terminal (default):
+## Customization Guide
+
+### 1. Update Portfolio Content (`src/data/data.js`)
+
+| Export | What It Controls |
+| :--- | :--- |
+| `siteConfig` | Navbar `brandName`, browser `pageTitle`, `footerText`, and `defaultTheme` (`"dark"` or `"light"`) |
+| `socialLinks` | Social profiles (`github`, `linkedin`, `x`, `instagram`, `facebook`, `website`) used in Hero & Contact |
+| `contactdata` | Contact section `heading`, `subtitle`, and `email` (`mailto:`) |
+| `homedata` | Hero `name`, `intro`, typewriter `tech` roles, `resumeLink` (leave `""` to hide), and optional hero `image` |
+| `aboutdata` | About `heading`, `intro`, `description`, profile `image`, and `techStack` icons |
+| `experiencedata` | Work experience cards (`title`, `subtitle`, `duration`, `description`, `image`, `githubLink`, `website`) |
+| `educationdata` | Timeline entries (`course`, `college`, `university`, `year`, `grade`) |
+| `skillsdata` | Skill cards (`name`, `image`) |
+| `projectsdata` | Flip-card projects (`title`, `subtitle`, `description`, `image`, `tech`, `githubLink`, `websiteLink`, `downloadLink`) |
+
+> **Tip:** Leaving `experiencedata`, `educationdata`, `skillsdata`, or `projectsdata` empty (`[]`) automatically hides that section and removes it from the navbar.
+
+### 2. Replace Images & Resume
+
+- Place your images in `public/image/` and reference them as `./image/your-file.jpg` in `src/data/data.js`.
+- Place your resume PDF at `public/resume.pdf` and set `homedata.resumeLink` to `"./resume.pdf"` (or link to an external URL).
+
+### 3. Customize Theme & Typography (`src/index.css`)
+
+Update the CSS custom properties in `:root` (dark mode) and `[data-theme="light"]` (light mode) inside `src/index.css`:
+- Colors & surfaces: `--primary`, `--secondary`, `--icon-color`, `--card-bg`, `--bg-gradient`
+- Fonts: `--font-body`, `--font-heading`
+
+### 4. Update SEO Metadata & Favicon (`index.html`)
+
+- Update `<title>`, `<meta name="description">`, and Open Graph / Twitter Card tags (`og:url`, `og:title`, `og:description`, `og:image`) in `index.html`.
+- Replace `public/favicon.svg` with your own icon if desired.
+
+---
+
+## Project Structure
 
 ```text
-http://localhost:5173
+Developer-Portfolio/
+├── .github/
+│   ├── ISSUE_TEMPLATE/        # Bug report & feature request templates
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows/             # CI (lint + build) & GitHub Pages deploy
+├── public/
+│   ├── favicon.svg
+│   └── image/                 # Place your profile & project images here
+├── src/
+│   ├── components/            # Shared UI (NavigationBar, BackToTop, CircleButton, Footer)
+│   ├── data/data.js           # Single-file portfolio configuration
+│   ├── features/              # Sections (Header, About, Experience, Education, Skills, Projects, Contact)
+│   ├── hooks/useTheme.js      # Light/Dark theme hook with localStorage persistence
+│   └── utils/socialIcons.js   # Platform icon mapping & safe link helper
+├── index.html                 # SEO, Open Graph metadata & anti-FOUC theme script
+└── vite.config.js             # Vite config with relative base path
 ```
 
-5. Build for production:
+---
 
-```bash
-npm run build
-```
+## Deployment
 
-6. Preview the production build locally:
+`vite.config.js` is configured with `base: './'`, so the production build works seamlessly on both root domains and repository subpaths.
 
-```bash
-npm run preview
-```
-
-### How to Customize
-
-Most of the portfolio can be customized without touching any React components:
-
-1. **Edit your content in `src/data/data.js`:**
-   * `siteConfig`: Navbar brand/logo text, footer text, and `defaultTheme` (`"dark"` or `"light"`).
-   * `socialLinks`: Your social profiles (`github`, `linkedin`, `x`, `instagram`, `facebook`, `website`). Used in both the Hero and Contact sections.
-   * `contactdata`: Contact heading, subtitle, and email address.
-   * `homedata`: Name, intro line, typewriter roles, `resumeLink` (set to `""` to hide), and optional custom hero `image`.
-   * `aboutdata`: Section heading, bio text, profile photo, and `techStack` icons.
-   * `experiencedata`, `educationdata`, `skillsdata`, `projectsdata`: Add, edit, or remove entries. **Leave any array empty (`[]`) to automatically hide that section and its navbar link.**
-2. **Replace images & resume:**
-   * Place your photos inside `public/image/` and reference them as `./image/your-photo.jpg` in `src/data/data.js`.
-   * Place your resume PDF in `public/resume.pdf` (or set `homedata.resumeLink` to an external URL).
-3. **Customize colors, fonts & themes:**
-   * Edit the dark (`:root`) and light (`[data-theme="light"]`) CSS variables in `src/index.css` (`--primary`, `--secondary`, `--icon-color`, `--card-bg`, `--bg-gradient`, `--font-body`, `--font-heading`).
-4. **Update page title, favicon & social preview (SEO):**
-   * Update `<title>`, `<meta name="description">`, and the Open Graph / Twitter Card tags in `index.html`, and replace `public/favicon.svg` with your own icon if desired.
-
-### Deployment
-
-This template is configured with `base: './'` in `vite.config.js` so it works out of the box on root domains and subpaths:
-
-* **GitHub Pages (Automatic):**
+- **GitHub Pages (Automatic):**
   1. Fork this repository and customize `src/data/data.js`.
-  2. In your GitHub repo, go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
-  3. Push to `main` — the included `.github/workflows/deploy.yml` workflow will automatically build and publish your site.
-* **Vercel:** Import your forked repository at [vercel.com/new](https://vercel.com/new) (Vite is auto-detected; build command `npm run build`, output directory `dist`).
-* **Netlify:** Import your forked repository at [app.netlify.com](https://app.netlify.com/) (build command `npm run build`, publish directory `dist`).
+  2. In your repository, navigate to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
+  3. Push to `main` — `.github/workflows/deploy.yml` will automatically build and publish your portfolio.
+- **Vercel:** Import your repository at [vercel.com/new](https://vercel.com/new) (Build Command: `npm run build`, Output Directory: `dist`).
+- **Netlify:** Import your repository at [app.netlify.com](https://app.netlify.com/) (Build Command: `npm run build`, Publish Directory: `dist`).
 
-## Contribution
+---
 
-We welcome contributions! If you'd like to contribute to Developer Portfolio, please follow our [Contribution Guidelines](https://github.com/SubramanyaKS/Developer-Portfolio/blob/main/CONTRIBUTING.md).
+## Contributing
 
-### Credits
+Contributions, issues, and feature requests are welcome! Please read the [Contribution Guidelines](./CONTRIBUTING.md) before opening a pull request.
 
-* SVG images used from [SVGRepo](https://www.svgrepo.com/)
+## License
+
+This project is open source and available under the [MIT License](./LICENSE).
+
+## Credits
+
+- Icons & SVG resources from [Font Awesome](https://fontawesome.com/), [Icons8](https://icons8.com/), and [SVGRepo](https://www.svgrepo.com/).
